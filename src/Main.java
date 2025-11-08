@@ -13,10 +13,7 @@ public class Main
         int size =str.length();
 
         //Creating an array to hold the characters of the string
-        char [] chr= new char[size];
-
-        //Saving characters to the array
-        chr = str.toCharArray();
+        char [] chr= str.toCharArray();
 
         //printing the characters
         for(int i=0; i<size; i++ )
